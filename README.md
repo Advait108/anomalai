@@ -2,6 +2,8 @@
 
 **Real-time workplace safety analysis: parallel computer vision + zero-shot ML + LLM hazard reporting.**
 
+Built at PennApps XXVI (Sep 2025) by Advait Alluri, Neil Purohit, Sandeep Vinay Senthil Kumar, and pranavr11. Original repo: https://github.com/svkayy/anomalai
+
 Anomalai ingests images or video from a construction or industrial site and returns per-object 3D coordinates, CLIP zero-shot labels, BART safety classification, and a Gemini hazard narrative — all driven by a CoreML SAM2 segmentation pipeline that sweeps the frame with a parallel grid.
 
 ---
